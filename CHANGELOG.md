@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.1](https://github.com/cycle/entity-behavior-uuid/compare/1.3.0...1.3.1) (2026-12-25)
+
+
+### Dependencies
+
+* require cycle/testing ^1.0 ([cdfbce9](https://github.com/cycle/entity-behavior-uuid/commit/cdfbce9d578e5c1b4dec2bf05ba83ad757cd38af))
+
 ## [1.3.0](https://github.com/cycle/entity-behavior-uuid/compare/1.2.0...1.3.0) (2026-11-21)
 
 
