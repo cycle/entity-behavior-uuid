@@ -54,11 +54,13 @@ final class Uuid2 extends Uuid
         $this->nullable = $nullable;
     }
 
+    #[\Override]
     protected function getListenerClass(): string
     {
         return Listener::class;
     }
 
+    #[\Override]
     #[ArrayShape([
         'field' => 'string',
         'localDomain' => 'int',

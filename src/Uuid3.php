@@ -42,11 +42,13 @@ final class Uuid3 extends Uuid
         $this->nullable = $nullable;
     }
 
+    #[\Override]
     protected function getListenerClass(): string
     {
         return Listener::class;
     }
 
+    #[\Override]
     #[ArrayShape(['field' => 'string', 'namespace' => 'string', 'name' => 'string', 'nullable' => 'bool'])]
     protected function getListenerArgs(): array
     {
